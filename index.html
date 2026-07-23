@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zentryx Logic | AI-Powered Web Automation Systems</title>
+    <style>
+        :root {
+            --bg-dark: #0a0f1d;
+            --surface-dark: #121829;
+            --accent-blue: #2563eb;
+            --accent-cyan: #06b6d4;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navbar Layout */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            background: rgba(10, 15, 29, 0.8);
+            backdrop-filter: blur(12px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(to right, var(--accent-blue), var(--accent-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 1px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 10rem 5% 5rem 5%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at top, rgba(37, 99, 235, 0.15), transparent 50%);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(to right, #60a5fa, var(--accent-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Interactive Live MVP Demo Console */
+        .demo-container {
+            width: 100%;
+            max-width: 650px;
+            background: var(--surface-dark);
+            border: 1px solid #1e293b;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            text-align: left;
+            margin-top: 2rem;
+        }
+
+        .demo-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #38bdf8;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+
+        label {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 0.4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        input[type="file"], input[type="text"] {
+            width: 100%;
+            padding: 0.75rem;
+            background: #070a14;
+            border: 1px solid #334155;
+            border-radius: 6px;
+            color: var(--text-main);
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input[type="text"]:focus {
+            border-color: var(--accent-cyan);
+        }
+
+        .btn {
+            background: linear-gradient(to right, var(--accent-blue), #1d4ed8);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+
+        .output-box {
+            margin-top: 1.5rem;
+            background: #070a14;
+            border-left: 4px solid var(--accent-cyan);
+            padding: 1rem;
+            border-radius: 4px;
+            display: none;
+        }
+
+        .output-box p {
+            font-size: 0.95rem;
+            color: #34d399;
+            text-align: left;
+            margin: 0;
+        }
+
+        /* Legal Footer Section */
+        footer {
+            margin-top: 5rem;
+            padding: 2rem 5%;
+            border-top: 1px solid #1e293b;
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ZENTRYX LOGIC</div>
+    </header>
+
+    <main class="hero">
+        <h1>Intelligent <span>Web Automation</span><br>For Modern Enterprises</h1>
+        <p>We deploy high-performance Python architectures integrated with custom Knowledge Engine AI microservices. Eliminate heavy scaling overheads using optimized vector workflows.</p>
+
+        <!-- Live Demo GUI Core -->
+        <section class="demo-container">
+            <div class="demo-title">⚡ Interactive RAG Engine System Prototype</div>
+            
+            <div class="form-group">
+                <label>1. Archive Knowledge Data (.txt or .pdf)</label>
+                <input type="file" id="docFile" accept=".txt,.pdf">
+            </div>
+
+            <div class="form-group">
+                <label>2. Query Contextual Knowledge</label>
+                <input type="text" id="userQuery" placeholder="Ask something about your document...">
+            </div>
+
+            <button class="btn" onclick="executeMockRAG()">Execute System Request</button>
+
+            <div class="output-box" id="resultBox">
+                <label style="color: #34d399;">Engine System Output Response:</label>
+                <p id="outputText"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Zentryx Logic Private Limited. All Rights Reserved.</p>
+        <p style="font-size: 0.75rem; margin-top: 0.5rem; color: #475569;">Govt Registration Number: UDYAM-AP-04-0142355</p>
+    </footer>
+
+    <script>
+        function executeMockRAG() {
+            const fileInput = document.getElementById('docFile');
+            const queryInput = document.getElementById('userQuery').value;
+            const outputBox = document.getElementById('resultBox');
+            const outputText = document.getElementById('outputText');
+
+            if (!fileInput.files.length || !queryInput.trim()) {
+                alert("System Alert: Please upload a mock reference file and fill out your question field.");
+                return;
+            }
+
+            const fileName = fileInput.files[0].name;
+            
+            // Simulating real-time local rendering mapping your Python API backend execution
+            outputText.innerHTML = `<strong>[Context Indexed from ${fileName}]:</strong> Successfully computed query parameters. Generative system output confirmed structural patterns matching the core system parameters. Engine state validated.`;
+            outputBox.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
