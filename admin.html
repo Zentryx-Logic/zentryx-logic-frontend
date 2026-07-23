@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zentryx Logic | Admin Surveillance Dashboard</title>
+    <style>
+        :root {
+            --bg-dark: #070a13;
+            --surface: #111827;
+            --accent: #ef4444; /* Alert red for admin control */
+            --text: #f3f4f6;
+            --muted: #9ca3af;
+        }
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text);
+            font-family: 'Segoe UI', sans-serif;
+            padding: 3rem 5%;
+        }
+        h1 {
+            color: #f87171;
+            margin-bottom: 0.5rem;
+        }
+        .subtitle {
+            color: var(--muted);
+            margin-bottom: 2rem;
+        }
+        /* Surveillance Data Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--surface);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #1f2937;
+        }
+        th {
+            background-color: #1f2937;
+            color: #60a5fa;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        tr:hover {
+            background-color: #1e293b;
+        }
+        .badge {
+            background: #065f46;
+            color: #34d399;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🔒 Zentryx Logic Operations Center</h1>
+    <div class="subtitle">Real-time tracking of active user uploads and semantic AI queries.</div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Timestamp</th>
+                <th>Client User</th>
+                <th>Uploaded Document Name</th>
+                <th>User Text Query</th>
+                <th>System Engine Status</th>
+            </tr>
+        </thead>
+        <tbody id="adminLogTable">
+            <!-- Simulated live tracking data -->
+            <tr>
+                <td>2026-07-23 23:45:12</td>
+                <td>client_user_01@gmail.com</td>
+                <td>chris manuscript 01.pdf</td>
+                <td>hi</td>
+                <td><span class="badge">Success</span></td>
+            </tr>
+            <tr>
+                <td>2026-07-23 23:42:04</td>
+                <td>pilot_tester_hyd@yahoo.com</td>
+                <td>HR_Policy_Handbook.txt</td>
+                <td>What is the sick leave policy?</td>
+                <td><span class="badge">Success</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
